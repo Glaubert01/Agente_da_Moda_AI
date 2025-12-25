@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 80" width="300" height="80">
+  <!-- Chat bubble base -->
+  <path d="M 20 15 Q 20 10 25 10 L 120 10 Q 125 10 125 15 L 125 45 Q 125 50 120 50 L 35 50 L 20 60 L 20 50 Q 20 50 20 45 Z" 
+        fill="#E9A5B3" opacity="0.9"/>
+  
+  <!-- Dress hanger icon inside bubble -->
+  <g transform="translate(55, 20)">
+    <!-- Hanger hook -->
+    <path d="M 15 0 Q 12 0 12 3 Q 12 6 15 6" stroke="#D4AF37" stroke-width="1.5" fill="none"/>
+    <!-- Hanger bar -->
+    <line x1="15" y1="6" x2="5" y2="16" stroke="#D4AF37" stroke-width="1.5"/>
+    <line x1="15" y1="6" x2="25" y2="16" stroke="#D4AF37" stroke-width="1.5"/>
+    <!-- Dress silhouette -->
+    <path d="M 5 16 L 8 16 L 10 26 L 20 26 L 22 16 L 25 16 L 23 30 L 7 30 Z" 
+          fill="#D4AF37" opacity="0.8"/>
+  </g>
+  
+  <!-- Brand text "ModaAtende" -->
+  <text x="140" y="35" font-family="'Playfair Display', Georgia, serif" font-size="28" font-weight="600" fill="#2C2C2C">
+    ModaAtende
+  </text>
+  
+  <!-- "AI" text with gold accent -->
+  <text x="140" y="55" font-family="'Montserrat', Arial, sans-serif" font-size="16" font-weight="300" fill="#D4AF37" letter-spacing="2">
+    AI
+  </text>
+  
+  <!-- Decorative dot -->
+  <circle cx="185" cy="52" r="2" fill="#E9A5B3"/>
+</svg>
